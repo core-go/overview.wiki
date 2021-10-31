@@ -6,7 +6,7 @@
 ![Collection of libraries of core-go](https://camo.githubusercontent.com/a7ef78cfca52e23f9484a56432be01a37fb7744995f05a5910b5554b1838e208/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a78684574357079776e6c67747348594b4b76635f64512e706e67)
 
 ## Databases
-![Database](https://cdn-images-1.medium.com/max/800/1*l1gZXFI5QuSx1x-K-QC7vQ.png)
+![Database](https://camo.githubusercontent.com/01c9e6dda6af2e00cc011d137927a03fc038d64668ea4a2b436f0f899a4652c2/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a6c31675a584649355175537831782d4b2d51433776512e706e67)
 - SQL: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Mongo: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Casandra
@@ -19,12 +19,12 @@
 - Samples are at [go-storage](https://github.com/project-samples/go-storage)
 
 ## Cross-cutting concerns
-![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*Ro5-GCurHgVRltj6tlUP2w.png)
+![cross-cutting concerns](https://camo.githubusercontent.com/f18c275b941d7c2554549b906c1173daf3eb26b28192a893e799e0133192eead/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a526f352d47437572486756526c746a36746c555032772e706e67)
 - We provide many libraries to minimize effort for cross-cutting concerns, which can be used by an AOP framework
 - We do not implement an AOP framework
 
 #### Evaluate effort for cross-cutting concerns
-![Effort for cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*XOc0avKBb_lsf1M9fUzDZA.png)
+![Effort for cross-cutting concerns](https://camo.githubusercontent.com/49bd125a8efd5afd6a5aeb861a9aacddd1d9ed04048df04522446ef771d8aae1/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a584f633061764b42625f6c7366314d3966557a445a412e706e67)
 
 ### Health Check
 ![health](https://camo.githubusercontent.com/563b71e07ce74a6457066dc41260addf5e131db81b0903a0250a59cbd7634ae5/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a316b4645637876714d445a665457476d4a54454537672e706e67)
