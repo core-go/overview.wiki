@@ -53,8 +53,10 @@ Support for CRUD, search (not required in every application)
 
 ## Communication
 ### Email
+![Email](https://cdn-images-1.medium.com/max/800/1*7JF4OG9zBysuJqrOIX2Jvg.png)
 Build some standard interfaces, which can be shared by multiple providers: SMTP and Sendgrid
 ### Message Queue
+![Message Queue](https://cdn-images-1.medium.com/max/800/1*5PIv8Aaj4g01XPPFaiC0YA.png)
 #### Support these providers
 - Amazon Simple Queue Service (SQS) at [sqs](https://github.com/core-go/mq/tree/main/sqs)
 - Google Cloud Pub/Sub at [pubsub](https://github.com/core-go/mq/tree/main/pubsub)
