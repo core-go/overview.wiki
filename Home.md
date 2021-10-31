@@ -18,6 +18,13 @@
 - Samples are at (go-storage)[https://github.com/project-samples/go-storage] and [go-uploads](https://github.com/project-samples/go-upload)
 
 ## Minimize effort for cross-cutting concerns
+![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*Clu37q9FjDGjkJsR_nvTIw.png)
+- We provide many libraries to minimize effort for cross-cutting concerns, which can be used by an AOP framework
+- We do not implement an AOP framework
+
+### Health Check
+![health](https://cdn-images-1.medium.com/max/800/1*1kFEcxvqMDZfTWGmJTEE7g.png)
+
 ### Security
 - Identity and Access Management: Authorization at middleware, support http ([mux](https://github.com/gorilla/mux), [chi](https://github.com/go-chi/chi)), [gin](https://github.com/gin-gonic/gin), [echo](https://github.com/labstack/echo)
 - Crypto
@@ -62,7 +69,7 @@ Support for CRUD, search (not required in every application)
 ### Email
 ![Email](https://camo.githubusercontent.com/1a239ae784d3f8c33517b2b4b0860f6e438432c6589191072ae773204918fc39/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a374a46344f47397a427973754a71724f4958324a76672e706e67)
 - Build some standard interfaces, which can be shared by multiple providers: SMTP and Sendgrid
-- The sample is (go-authentication)[https://github.com/project-samples/go-authentication]
+- The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### Message Queue
 ![Message Queue](https://camo.githubusercontent.com/25ff46695aa80731f9814cff5036e38f65597cf76fd0cb93a1425745184a807a/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a355049763841616a34673031585050466169433059412e706e67)
