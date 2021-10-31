@@ -6,8 +6,9 @@
 ![Collection of libraries of core-go](https://camo.githubusercontent.com/a7ef78cfca52e23f9484a56432be01a37fb7744995f05a5910b5554b1838e208/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a78684574357079776e6c67747348594b4b76635f64512e706e67)
 
 ## Databases
-- SQL
-- Mongo
+![Database](https://cdn-images-1.medium.com/max/800/1*l1gZXFI5QuSx1x-K-QC7vQ.png)
+- SQL: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
+- Mongo: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Casandra
 - Dynamodb
 - Firestore
@@ -15,12 +16,15 @@
 
 ## Storage
 ![storage](https://camo.githubusercontent.com/5f7b19bd0bc82451fa2a3c8b696715560d67f091b1597aaf3a3c644e82bd6e19/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a68657750665f4f61646b766f31674454696d6a5949512e706e67)
-- Samples are at (go-storage)[https://github.com/project-samples/go-storage] and [go-uploads](https://github.com/project-samples/go-upload)
+- Samples are at [go-storage](https://github.com/project-samples/go-storage)
 
 ## Cross-cutting concerns
 ![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*Ro5-GCurHgVRltj6tlUP2w.png)
 - We provide many libraries to minimize effort for cross-cutting concerns, which can be used by an AOP framework
 - We do not implement an AOP framework
+
+#### Evaluate effort for cross-cutting concerns
+![Effort for cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*XOc0avKBb_lsf1M9fUzDZA.png)
 
 ### Health Check
 ![health](https://camo.githubusercontent.com/563b71e07ce74a6457066dc41260addf5e131db81b0903a0250a59cbd7634ae5/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a316b4645637876714d445a665457476d4a54454537672e706e67)
