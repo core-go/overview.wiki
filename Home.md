@@ -112,16 +112,16 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://camo.githubusercontent.com/a394ea3c13f690ecb9cf4a1747973cce1bdc8558e659040995003e96e486f88a/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a56504f343261596a736c6d524937424c6369796a77412e706e67)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
 
 ### oauth2
-![oauth2](https://camo.githubusercontent.com/a6cd5e06400bce64e704cae6bca2de6726d8c8fa0968baec74f0c5aa018594c6/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a4b615a64434239675a6745356c646543597a763834412e706e67)
+![oauth2](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
 
 ### sign up
-![sign up](https://camo.githubusercontent.com/3202736e57f5c785f1a1cf13b3a26876502547f49502358c239bd4006362b1fc/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a73586a4f4362654339796a586e684e32676c706950672e706e67)
+![sign up](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
 #### sign up with password
 - sign up with password
 - verify account (without password)
@@ -129,7 +129,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - sign up without password
 - verify account (require to input password)
 ### password
-![password](https://camo.githubusercontent.com/c1aa4eeae3a5056cfc9d0cf59583e2d9555a25dfea538bfcfa2249ef08a7fe40/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a514a344a33506b6b734d69586f6751396546414142412e706e67)
+![password](https://cdn-images-1.medium.com/max/800/1*fJQ4hxEYqMCVfRpn1qlcpA.png)
 - forgot password
 - change password (also support change password 2 factors)
 - reset password
