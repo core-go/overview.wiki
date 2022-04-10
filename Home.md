@@ -112,7 +112,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*o4xNESH_Jy_i4PFBzRCiWw.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
