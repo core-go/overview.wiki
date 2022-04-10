@@ -7,6 +7,8 @@
 ### Libraries of core-go
 ![Collection of libraries of core-go](https://camo.githubusercontent.com/a7ef78cfca52e23f9484a56432be01a37fb7744995f05a5910b5554b1838e208/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a78684574357079776e6c67747348594b4b76635f64512e706e67)
 
+![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*CLN6C7rEEeUuS0qNy7GiDg.png)
+
 ## Databases
 ![Database](https://camo.githubusercontent.com/01c9e6dda6af2e00cc011d137927a03fc038d64668ea4a2b436f0f899a4652c2/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a6c31675a584649355175537831782d4b2d51433776512e706e67)
 - SQL: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
