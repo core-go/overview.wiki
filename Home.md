@@ -108,7 +108,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - Consume message and handle by batch
 
 ### Reusable business components
-![Reusable business components](https://camo.githubusercontent.com/ea532f30062f85ea549d50ba4da256c99d4a978a1c5e4152a23dd6544b6fc4ab/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a484d41343065666c5f3431386f7950667541423751672e706e67)
+![Reusable business components](https://cdn-images-1.medium.com/max/800/1*H_X7bQb5DTMUEgIxLD2Qiw.png)
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
