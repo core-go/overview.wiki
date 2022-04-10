@@ -11,6 +11,8 @@
 
 ## Databases
 ![Database](https://camo.githubusercontent.com/01c9e6dda6af2e00cc011d137927a03fc038d64668ea4a2b436f0f899a4652c2/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a6c31675a584649355175537831782d4b2d51433776512e706e67)
+![Database](https://cdn-images-1.medium.com/max/800/1*jVB1ggRPq56BL93-H0Tr3Q.png)
+
 - SQL: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Mongo: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Casandra
@@ -20,6 +22,7 @@
 
 ## Storage
 ![storage](https://camo.githubusercontent.com/5f7b19bd0bc82451fa2a3c8b696715560d67f091b1597aaf3a3c644e82bd6e19/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a68657750665f4f61646b766f31674454696d6a5949512e706e67)
+![storage](https://cdn-images-1.medium.com/max/800/1*rMXD4yGNXW6rL4HA27XsFA.png)
 - Samples are at [go-storage](https://github.com/project-samples/go-storage)
 
 ## Cross-cutting concerns
@@ -83,6 +86,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 ### Communication
 #### Email
 ![Email](https://camo.githubusercontent.com/1a239ae784d3f8c33517b2b4b0860f6e438432c6589191072ae773204918fc39/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a374a46344f47397a427973754a71724f4958324a76672e706e67)
+![Email](https://cdn-images-1.medium.com/max/800/1*W74Lr5HIUqhPnXDKIzJgAw.png)
 - Build some standard interfaces, which can be shared by multiple providers: SMTP and Sendgrid
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
