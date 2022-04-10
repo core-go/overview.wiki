@@ -118,7 +118,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - 2 factor authentication
 
 ### oauth2
-![oauth2](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
+![oauth2](https://cdn-images-1.medium.com/max/800/1*MKbrWAzH-Dv0prthLrSqSQ.png)
 
 ### sign up
 ![sign up](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
