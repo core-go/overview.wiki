@@ -27,7 +27,7 @@
 - We provide many libraries to minimize effort for cross-cutting concerns, which can be used by an AOP framework
 - We do not implement an AOP framework
 
-![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*U-PYvsJhXpo_DG4oZ2u7tA.png)
+![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*VAlU_vK8wvBr3Cp8HckheQ.png)
 
 #### Evaluate effort for cross-cutting concerns
 ![Effort for cross-cutting concerns](https://camo.githubusercontent.com/49bd125a8efd5afd6a5aeb861a9aacddd1d9ed04048df04522446ef771d8aae1/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a584f633061764b42625f6c7366314d3966557a445a412e706e67)
