@@ -113,17 +113,17 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - Consume message and handle by batch
 
 ### Reusable business components
-![Reusable business components](https://cdn-images-1.medium.com/max/800/1*ytgOpqz_peOC4Vj2inWKfg.png)
+![Reusable business components](https://cdn-images-1.medium.com/max/800/1*H_X7bQb5DTMUEgIxLD2Qiw.png)
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://cdn-images-1.medium.com/max/800/1*o4xNESH_Jy_i4PFBzRCiWw.png)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*mtqZ7ednAhWFCVJXWrDmmg.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
 
 ### oauth2
-![oauth2](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
+![oauth2](https://cdn-images-1.medium.com/max/800/1*QWo6lv7CiZWZUrPkvxEc9Q.png)
 
 ### sign up
 ![sign up](https://cdn-images-1.medium.com/max/800/1*Y7VzGox4raL8vY1Ap2wPSQ.png)
@@ -134,7 +134,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - sign up without password
 - verify account (require to input password)
 ### password
-![password](https://cdn-images-1.medium.com/max/800/1*fJQ4hxEYqMCVfRpn1qlcpA.png)
+![password](https://cdn-images-1.medium.com/max/800/1*EDyxVgwWL4bbEXhC4aE8TQ.png)
 - forgot password
 - change password (also support change password 2 factors)
 - reset password
