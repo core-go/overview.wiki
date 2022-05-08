@@ -117,13 +117,13 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://cdn-images-1.medium.com/max/800/1*mtqZ7ednAhWFCVJXWrDmmg.png)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*o4xNESH_Jy_i4PFBzRCiWw.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
 
 ### oauth2
-![oauth2](https://cdn-images-1.medium.com/max/800/1*MKbrWAzH-Dv0prthLrSqSQ.png)
+![oauth2](https://cdn-images-1.medium.com/max/800/1*QWo6lv7CiZWZUrPkvxEc9Q.png)
 
 ### sign up
 ![sign up](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
