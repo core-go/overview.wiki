@@ -98,6 +98,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 
 #### Message Queue
 ![Message Queue](https://cdn-images-1.medium.com/max/800/1*LCf2Rt7cMk9SPNJ4gX7EyQ.png)
+![Message Queue](https://cdn-images-1.medium.com/max/800/1*RV6V8m2w6BYwxrU3IUQUXg.png)
 ##### The samples are [go-subscription](https://github.com/project-samples/go-subscription) and [go-batch-subscription](https://github.com/project-samples/go-batch-subscription)
 ##### Support these providers
 - Amazon Simple Queue Service (SQS) at [sqs](https://github.com/core-go/mq/tree/main/sqs)
