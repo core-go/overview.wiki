@@ -113,11 +113,11 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - Consume message and handle by batch
 
 ### Reusable business components
-![Reusable business components](https://cdn-images-1.medium.com/max/800/1*ytgOpqz_peOC4Vj2inWKfg.png)
+![Reusable business components](https://cdn-images-1.medium.com/max/800/1*H_X7bQb5DTMUEgIxLD2Qiw.png)
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://cdn-images-1.medium.com/max/800/1*o4xNESH_Jy_i4PFBzRCiWw.png)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*mtqZ7ednAhWFCVJXWrDmmg.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
