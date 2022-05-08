@@ -12,6 +12,7 @@
 ## Databases
 ![Database](https://camo.githubusercontent.com/01c9e6dda6af2e00cc011d137927a03fc038d64668ea4a2b436f0f899a4652c2/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a6c31675a584649355175537831782d4b2d51433776512e706e67)
 ![Database](https://cdn-images-1.medium.com/max/800/1*jVB1ggRPq56BL93-H0Tr3Q.png)
+![Database](https://cdn-images-1.medium.com/max/800/1*WXPo9Bni96agxdIHv6AcaQ.png)
 
 - SQL: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Mongo: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
