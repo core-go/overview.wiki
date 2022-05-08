@@ -41,6 +41,7 @@
 ![Effort for cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*hw4u8dnuXmd6hVIv0Svuyg.png)
 ### Health Check
 ![health](https://camo.githubusercontent.com/563b71e07ce74a6457066dc41260addf5e131db81b0903a0250a59cbd7634ae5/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a316b4645637876714d445a665457476d4a54454537672e706e67)
+![health](https://cdn-images-1.medium.com/max/800/1*KcvVhAPhZf-m1Gog-zRiSg.png)
 ![health](https://cdn-images-1.medium.com/max/800/1*kpS3APCEGJQ5KxtvCAtURQ.png)
 
 ### Logging
