@@ -2,12 +2,12 @@
 - GO libraries to develop micro services
 ### Microservice Architect
 ![Microservice Architect](https://camo.githubusercontent.com/368cfac1508618ab027885ebfb3df1d4eee4d93445352de354162b7806892aa5/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a3045744f716c524b69456836544f536a6764636766772e706e67)
-![Microservice Architect](https://cdn-images-1.medium.com/max/800/1*fU0xY0GpwUNVlZQz5OxPLg.png)
+![Microservice Architect](https://cdn-images-1.medium.com/max/800/1*wuabcefLsNmOOqQB7dSLgg.png)
 
 ### Libraries of core-go
 ![Collection of libraries of core-go](https://camo.githubusercontent.com/a7ef78cfca52e23f9484a56432be01a37fb7744995f05a5910b5554b1838e208/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a78684574357079776e6c67747348594b4b76635f64512e706e67)
 
-![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*CLN6C7rEEeUuS0qNy7GiDg.png)
+![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*bnsHDzTXilvfmI-HbNnK9Q.png)
 
 ## Databases
 ![Database](https://cdn-images-1.medium.com/max/800/1*eoYXeFmlIOF-chOCVqJa0A.png)
