@@ -26,11 +26,9 @@
 ## Cross-cutting concerns
 ![A typical micro service](https://cdn-images-1.medium.com/max/800/1*rYX8Hd8uwPhl2M7Yqg2Iig.png)
 
-![cross-cutting concerns](https://camo.githubusercontent.com/f18c275b941d7c2554549b906c1173daf3eb26b28192a893e799e0133192eead/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a526f352d47437572486756526c746a36746c555032772e706e67)
+![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*y088T4NoJNrL9sqrKeSyqw.png)
 - We provide many libraries to minimize effort for cross-cutting concerns, which can be used by an AOP framework
 - We do not implement an AOP framework
-
-![cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*VAlU_vK8wvBr3Cp8HckheQ.png)
 
 #### Evaluate effort for cross-cutting concerns
 ![Effort for cross-cutting concerns](https://cdn-images-1.medium.com/max/800/1*hw4u8dnuXmd6hVIv0Svuyg.png)
