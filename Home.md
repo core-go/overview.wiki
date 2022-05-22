@@ -29,6 +29,7 @@
 - Samples are at [go-storage](https://github.com/project-samples/go-storage)
 
 ## Cross-cutting concerns
+![A typical micro service](https://cdn-images-1.medium.com/max/800/1*cm-OKrVE4zgNBPoQq1eu_A.png)
 ![cross-cutting concerns](https://camo.githubusercontent.com/f18c275b941d7c2554549b906c1173daf3eb26b28192a893e799e0133192eead/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a526f352d47437572486756526c746a36746c555032772e706e67)
 - We provide many libraries to minimize effort for cross-cutting concerns, which can be used by an AOP framework
 - We do not implement an AOP framework
