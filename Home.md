@@ -108,7 +108,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://cdn-images-1.medium.com/max/800/1*TtImxoV_xzeFr9WkN-iqJg.png)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*vR1JU008NUR4wKEgqwfuoA.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
@@ -117,7 +117,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 ![oauth2](https://cdn-images-1.medium.com/max/800/1*aSvPTTDaS-8lgOAdTMnc5A.png)
 
 ### sign up
-![sign up](https://cdn-images-1.medium.com/max/800/1*qbehH3RaHJh8yWERYaDZlA.png)
+![sign up](https://cdn-images-1.medium.com/max/800/1*0sdkqzddyf397NVwkVdRiw.png)
 #### sign up with password
 - sign up with password
 - verify account (without password)
@@ -125,7 +125,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - sign up without password
 - verify account (require to input password)
 ### password
-![password](https://cdn-images-1.medium.com/max/800/1*NjjydTu0V2DrsEsr9CKTYQ.png)
+![password](https://cdn-images-1.medium.com/max/800/1*yhIiALjJQJ70b5HfybefkQ.png)
 - forgot password
 - change password (also support change password 2 factors)
 - reset password
