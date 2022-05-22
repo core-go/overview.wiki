@@ -22,13 +22,10 @@
 - Elasticsearch
 
 ## Storage
-![storage](https://camo.githubusercontent.com/5f7b19bd0bc82451fa2a3c8b696715560d67f091b1597aaf3a3c644e82bd6e19/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a68657750665f4f61646b766f31674454696d6a5949512e706e67)
 ![storage](https://cdn-images-1.medium.com/max/800/1*jhZyB8E6JMTt7qGWG9cfkA.png)
 - Samples are at [go-storage](https://github.com/project-samples/go-storage)
 
 ## Cross-cutting concerns
-![A typical micro service](https://cdn-images-1.medium.com/max/800/1*cm-OKrVE4zgNBPoQq1eu_A.png)
-![A typical micro service](https://cdn-images-1.medium.com/max/800/1*lQXwyrS6mnRkJT9tniAfCw.png)
 ![A typical micro service](https://cdn-images-1.medium.com/max/800/1*rYX8Hd8uwPhl2M7Yqg2Iig.png)
 
 ![cross-cutting concerns](https://camo.githubusercontent.com/f18c275b941d7c2554549b906c1173daf3eb26b28192a893e799e0133192eead/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a526f352d47437572486756526c746a36746c555032772e706e67)
@@ -96,7 +93,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 #### Message Queue
-![Message Queue](https://cdn-images-1.medium.com/max/800/1*LCf2Rt7cMk9SPNJ4gX7EyQ.png)
+![Message Queue](https://cdn-images-1.medium.com/max/800/1*UbKJu2BcAYim8_oJg8Ns6A.png)
 ##### The samples are [go-subscription](https://github.com/project-samples/go-subscription) and [go-batch-subscription](https://github.com/project-samples/go-batch-subscription)
 ##### Support these providers
 - Amazon Simple Queue Service (SQS) at [sqs](https://github.com/core-go/mq/tree/main/sqs)
