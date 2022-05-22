@@ -10,9 +10,7 @@
 ![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*CLN6C7rEEeUuS0qNy7GiDg.png)
 
 ## Databases
-![Database](https://camo.githubusercontent.com/01c9e6dda6af2e00cc011d137927a03fc038d64668ea4a2b436f0f899a4652c2/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a6c31675a584649355175537831782d4b2d51433776512e706e67)
-![Database](https://cdn-images-1.medium.com/max/800/1*jVB1ggRPq56BL93-H0Tr3Q.png)
-![Database](https://cdn-images-1.medium.com/max/800/1*WXPo9Bni96agxdIHv6AcaQ.png)
+![Database](https://cdn-images-1.medium.com/max/800/1*eoYXeFmlIOF-chOCVqJa0A.png)
 
 - SQL: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
 - Mongo: Sample is [go-sql-mongo-rest-api](https://github.com/source-code-template/go-sql-mongo-rest-api)
@@ -106,20 +104,20 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - Consume message and handle by batch
 
 ### Reusable business components
-![Reusable business components](https://cdn-images-1.medium.com/max/800/1*H_X7bQb5DTMUEgIxLD2Qiw.png)
+![Reusable business components](https://cdn-images-1.medium.com/max/800/1*H4GJA_Sp_s6ig9k_AAZ5ag.png)
 - The sample is [go-authentication](https://github.com/project-samples/go-authentication)
 
 ### authentication
-![Authentication](https://cdn-images-1.medium.com/max/800/1*o4xNESH_Jy_i4PFBzRCiWw.png)
+![Authentication](https://cdn-images-1.medium.com/max/800/1*TtImxoV_xzeFr9WkN-iqJg.png)
 - authenticator
 - ldap authenticator
 - 2 factor authentication
 
 ### oauth2
-![oauth2](https://cdn-images-1.medium.com/max/800/1*QWo6lv7CiZWZUrPkvxEc9Q.png)
+![oauth2](https://cdn-images-1.medium.com/max/800/1*aSvPTTDaS-8lgOAdTMnc5A.png)
 
 ### sign up
-![sign up](https://cdn-images-1.medium.com/max/800/1*SufJib5W5IhZnph-FhumVA.png)
+![sign up](https://cdn-images-1.medium.com/max/800/1*qbehH3RaHJh8yWERYaDZlA.png)
 #### sign up with password
 - sign up with password
 - verify account (without password)
@@ -127,7 +125,7 @@ Samples are [go-admin](https://github.com/project-samples/go-admin), [go-backoff
 - sign up without password
 - verify account (require to input password)
 ### password
-![password](https://cdn-images-1.medium.com/max/800/1*fJQ4hxEYqMCVfRpn1qlcpA.png)
+![password](https://cdn-images-1.medium.com/max/800/1*NjjydTu0V2DrsEsr9CKTYQ.png)
 - forgot password
 - change password (also support change password 2 factors)
 - reset password
