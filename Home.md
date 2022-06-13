@@ -2,13 +2,11 @@
 - GO libraries to develop micro services
 ### Microservice Architect
 ![Microservice Architect](https://cdn-images-1.medium.com/max/800/1*vKeePO_UC73i7tfymSmYNA.png)
-
-### Libraries of core-go
-![Collection of libraries of core-go](https://camo.githubusercontent.com/a7ef78cfca52e23f9484a56432be01a37fb7744995f05a5910b5554b1838e208/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f3830302f312a78684574357079776e6c67747348594b4b76635f64512e706e67)
-
-![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*bnsHDzTXilvfmI-HbNnK9Q.png)
-![A typical micro service](https://cdn-images-1.medium.com/max/800/1*rYX8Hd8uwPhl2M7Yqg2Iig.png)
+### A typical micro service
+![A typical micro service](https://cdn-images-1.medium.com/max/800/1*y4kraPvTJ4s-le3HUik7vQ.png)
 ![Hexagon](https://cdn-images-1.medium.com/max/800/1*W9I167ANA7JxEUAihNxq2w.png)
+### Libraries of core-go
+![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*bnsHDzTXilvfmI-HbNnK9Q.png)
 ## Databases
 ![Database](https://cdn-images-1.medium.com/max/800/1*eoYXeFmlIOF-chOCVqJa0A.png)
 
