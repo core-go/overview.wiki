@@ -4,7 +4,7 @@
 ![Microservice Architect](https://cdn-images-1.medium.com/max/800/1*vKeePO_UC73i7tfymSmYNA.png)
 ### A typical micro service
 ![A typical micro service](https://cdn-images-1.medium.com/max/800/1*y4kraPvTJ4s-le3HUik7vQ.png)
-![Hexagon](https://cdn-images-1.medium.com/max/800/1*YwGz91xW57BxOLa3cg_hWA.png)
+![Hexagon](https://cdn-images-1.medium.com/max/800/1*TCvZmJxbVhjnSQsffFIA2Q.png)
 ### Libraries of core-go
 ![Collection of libraries of core-go](https://cdn-images-1.medium.com/max/800/1*bnsHDzTXilvfmI-HbNnK9Q.png)
 ## Databases
